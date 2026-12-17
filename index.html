@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Display</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background-color: #ffffff;
+    }
+    .frame-wrapper {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100dvh;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="frame-wrapper">
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbyCd4FnLZ1mNJsniiY6BbrTtm_O5hGfO0ygPiHuME9a45-Xg59BVZsdp8BZ8n_KJgwQoQ/exec?page=display"
+      title="Display"
+      loading="eager"
+      allow="geolocation; microphone; camera; fullscreen; clipboard-read; clipboard-write"
+      allowfullscreen>
+    </iframe>
+  </div>
+</body>
+</html>
